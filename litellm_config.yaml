@@ -7,8 +7,19 @@ model_list:
       model: gemini/gemini-4-carbon
       api_key: os.environ/GEMINI_API_KEY
 
-  - model_name: claude-opus*
+  - model_name: claude-fable*
     litellm_params: *carbon_config
+
+  # ==========================================
+  # Gemini 4 Neon の設定
+  # ==========================================
+  - model_name: gemini-4-neon
+    litellm_params: &neon_config
+      model: gemini/gemini-4-neon
+      api_key: os.environ/GEMINI_API_KEY
+
+  - model_name: claude-opus*
+    litellm_params: *neon_config
 
   # ==========================================
   # Gemini 4 Hydrogen の設定
