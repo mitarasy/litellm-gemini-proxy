@@ -7,7 +7,7 @@ model_list:
       model: gemini/gemini-4-carbon
       api_key: os.environ/GEMINI_API_KEY
 
-  - model_name: claude-opus-*
+  - model_name: claude-opus*
     litellm_params: *carbon_config
 
   # ==========================================
@@ -18,7 +18,7 @@ model_list:
       model: gemini/gemini-4-hydrogen
       api_key: os.environ/GEMINI_API_KEY
 
-  - model_name: claude-sonnet-*
+  - model_name: claude-sonnet*
     litellm_params: *hydrogen_config
 
   # ==========================================
@@ -29,8 +29,11 @@ model_list:
       model: gemini/gemini-3.5-flash-lite
       api_key: os.environ/GEMINI_API_KEY
 
-  - model_name: claude-haiku-*
+  - model_name: claude-haiku*
     litellm_params: *lite_config
 
 litellm_settings:
   drop_params: true
+
+general_settings:
+  dangerously_permit_weak_or_unset_master_key: true

@@ -2,7 +2,7 @@ services:
   litellm:
     image: ghcr.io/berriai/litellm:lts
     ports:
-      - "4000:4000"
+      - "127.0.0.1:4000:4000"
     volumes:
       - ./litellm_config.yaml:/app/config.yaml
     env_file:

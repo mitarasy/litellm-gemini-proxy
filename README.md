@@ -12,9 +12,9 @@
   - Gemini 3.5 Flash Lite (`gemini-3.5-flash-lite`) -> `gemini/gemini-3.5-flash-lite`
 
 - **Claude エイリアス機能**: ツール側でClaudeのモデル名として指定されたリクエストを、対応するクラスのGeminiモデルへ転送します。
-  - `claude-opus-*` → `gemini-4-carbon`
-  - `claude-sonnet-*` → `gemini-4-hydrogen`
-  - `claude-haiku-*` → `gemini-3.5-flash-lite`
+  - `claude-opus*` → `gemini-4-carbon`
+  - `claude-sonnet*` → `gemini-4-hydrogen`
+  - `claude-haiku*` → `gemini-3.5-flash-lite`
 
 ## 必要要件
 
