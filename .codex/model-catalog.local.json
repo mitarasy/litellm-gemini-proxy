@@ -219,14 +219,18 @@
       "supports_reasoning_effort_updates": true
     },
     {
-      "slug": "gemini-4-hydrogen",
-      "display_name": "gemini-4-hydrogen",
-      "description": "Local model: gemini-4-hydrogen via LiteLLM",
+      "slug": "gemini-helium",
+      "display_name": "gemini-helium",
+      "description": "Local model: gemini-helium via LiteLLM",
       "default_reasoning_level": "high",
       "supported_reasoning_levels": [
         {
+          "effort": "minimal",
+          "description": "Near-off thinking, lowest latency. Matches a near-off setting for most queries; suited for low-latency chat, high-throughput processing, routing, and simple extraction turns where full reasoning is unnecessary."
+        },
+        {
           "effort": "low",
-          "description": "Fewest tokens, lowest latency. Cost- and latency-sensitive workloads, such as fast chat and high-throughput processing. Still capable on agentic tasks."
+          "description": "Fewer tokens, low latency. Cost- and latency-sensitive workloads, such as fast chat and high-throughput processing. Still capable on agentic tasks."
         },
         {
           "effort": "medium",

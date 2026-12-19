@@ -1,4 +1,4 @@
-model = "gemini-4-hydrogen"
+model = "gemini-helium"
 model_provider = "litellm"
 model_catalog_json = "~/.codex/model-catalog.local.json"
 

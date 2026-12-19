@@ -22,15 +22,15 @@ model_list:
     litellm_params: *neon_config
 
   # ==========================================
-  # Gemini 4 Hydrogen の設定
+  # Gemini Helium の設定
   # ==========================================
-  - model_name: gemini-4-hydrogen
-    litellm_params: &hydrogen_config
-      model: gemini/gemini-4-hydrogen
+  - model_name: gemini-helium
+    litellm_params: &helium_config
+      model: gemini/gemini-helium
       api_key: os.environ/GEMINI_API_KEY
 
   - model_name: claude-sonnet*
-    litellm_params: *hydrogen_config
+    litellm_params: *helium_config
 
   # ==========================================
   # Gemini 3.5 Flash lite の設定
